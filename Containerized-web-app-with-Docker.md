@@ -16,4 +16,4 @@
 
 ###  5.) _**Running**_ our docker container in localhost:8080:
 
-![](https://github.com/vishnu-KSR/73772127130-DevOps-Assignment-2/blob/main/Docker-WebApp-containerization/Running%20Docker-container.png)
+![](https://github.com/vishnu-KSR/73772127130-DevOps-Assignment-2/blob/main/Docker-WebApp-containerization/running%20docker%20container.png)
